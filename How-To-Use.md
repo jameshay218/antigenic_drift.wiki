@@ -1,11 +1,11 @@
 
 This page is divided into 3 sections:
 
-1. [Running scripts](https://github.com/jameshay218/antigenic_drift/wiki/How-To-Use#Running-scripts)
+1. [Running scripts](https://github.com/jameshay218/antigenic_drift/wiki/How-To-Use#running-scripts)
 
-2. ['Exporting' to Matlab](https://github.com/jameshay218/antigenic_drift/wiki/How-To-Use#Exporting-to-Matlab)
+2. ['Exporting' to Matlab](https://github.com/jameshay218/antigenic_drift/wiki/How-To-Use#exporting-output-to-Matlab)
 
-3. [How to add new scenarios](https://github.com/jameshay218/antigenic_drift/wiki/How-To-Use#How-to-add-new-scenarios)
+3. [How to add new scenarios](https://github.com/jameshay218/antigenic_drift/wiki/How-To-Use#how-to-add-new-scenarios)
 
 
 
@@ -16,20 +16,24 @@ Simulations are primarily run with the script [`bindingavid/bindingavid_jobs_pc.
 Before running the script, there are several things to note for the script to run smoothly.
 
 * Check the working directory.
-
-![example screenshot](-)
+<p align="center">
+  <img src="https://github.com/jameshay218/antigenic_drift/wiki/images/workdir.png" height="40">
+</p>
 
 * The script uses array indexing in assigning input variables, so make sure that your desired files are at the correct index position and that specified files exist in the [**inputs**](https://github.com/jameshay218/antigenic_drift/tree/CityU/bindingavid/inputs) folder.
-
-![example screenshot](-)
+<p align="center">
+  <img src="https://github.com/jameshay218/antigenic_drift/wiki/images/inputVars.png" height="250">
+</p>
 
 * Verify that variable names in the script and the input parameter file match. 
-
-![example screenshot](-)
+<p align="center">
+  <img src="https://github.com/jameshay218/antigenic_drift/wiki/images/matchingVarNames.png" height="400">
+</p>
 
 * Make sure that an output subfolder with a matching name also exists.
-
-![example screenshot](-)
+<p align="center">
+  <img src="https://github.com/jameshay218/antigenic_drift/wiki/images/outFolder.png" height="150">
+</p>
 
 
 
@@ -40,7 +44,9 @@ Simulated results can be found in the [**outputs**](https://github.com/jameshay2
 
 **Note:** remember to remove the '.' in the subfolder name when copying it to the [**input**](https://github.com/hy39/BindingAnal/tree/CityU/data/input/) folder in the BindingAnal repo.
 
-![exporting](-)
+<p align="center">
+  <img src="https://github.com/jameshay218/antigenic_drift/wiki/images/export.png" height="250">
+</p>
 
 
 
@@ -58,21 +64,29 @@ For example, let's say that our new scenario is as follows:
 >     param.filenames = input_params_SAE.csv
 >     params.inputFile = hosts_1_ini.csv
 
-![edit1 at bindingavid_jobs_pc.R](-)
+<p align="center">
+  <img src="https://github.com/jameshay218/antigenic_drift/wiki/images/mod_script.png" height="200">
+</p>
 
-![edit2 at bindingavid_jobs_pc.R](-)
+<p align="center">
+  <img src="https://github.com/jameshay218/antigenic_drift/wiki/images/mod_flagCase.png" height="250">
+</p>
 
 
 
 ### 2. Add a new parameter file whenever necessary.
 Go to the [inputs](https://github.com/jameshay218/antigenic_drift/tree/CityU/bindingavid/inputs) subfolder to add the corresponding file whose name you stated in `param.filenames`. Note that the first field of the parameter file needs to **match** the corresponding variable stated in `param.types` (and by extension, `runName` too).
 
-![matching names](-)
+<p align="center">
+  <img src="https://github.com/jameshay218/antigenic_drift/wiki/images/mod_matchingVarNames.png" height="400">
+</p>
 
 
 ### 3. Modify the 'outputs' subfolder.
 Create a new subfolder under the [outputs](https://github.com/jameshay218/antigenic_drift/tree/CityU/bindingavid/outputs) subfolder and name it with the name we came up with in step 1.
 
-![output subfolder](-)
+<p align="center">
+  <img src="https://github.com/jameshay218/antigenic_drift/wiki/images/mod_outFolder.png" height="150">
+</p>
 
 After following the above 3 steps, we're now set to simulate the new scenario!
