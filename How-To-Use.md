@@ -37,6 +37,10 @@ Before running the script, there are several things to note for the script to ru
 
 
 
+
+
+***
+
 # 'Exporting' output to Matlab
 Simulation outputs are meant to be inputs for Matlab simulations as can be found in the repository [**BindingAnal**](https://github.com/hy39/BindingAnal).
 
@@ -51,6 +55,8 @@ Simulated results can be found in the [**outputs**](https://github.com/jameshay2
 
 
 
+
+***
 
 # How to add new scenarios
 To add a new scenario in the simulation,
@@ -90,3 +96,8 @@ Create a new subfolder under the [outputs](https://github.com/jameshay218/antige
 </p>
 
 After following the above 3 steps, we're now set to simulate the new scenario!
+
+
+
+
+***
